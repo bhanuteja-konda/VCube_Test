@@ -46,6 +46,7 @@ public class ArraysAss {
 		double avg = averageOfArrayElements(arr);
 		System.out.println("The Average of the Elements in the Array : " + avg);
 		sc.close();
+
 	}
 
 }
